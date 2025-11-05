@@ -1,0 +1,10 @@
+<div>
+    <label for="entrada">Escribe un mensaje para el padre: </label>
+    <input type="text" id="entrada" [(ngModel)]="mensaje">
+    <button type="button" (click)="enviarMensaje()">Enviar mensaje</button>
+</div>
+
+<div>
+    <button (click)="aumentar()">Agregar</button>
+    <button (click)="disminuir()">Disminuir</button>
+</div>

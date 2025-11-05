@@ -1,0 +1,13 @@
+<app-hijo
+    (mensajeDesdeHijo)="recibirMensaje($event)"
+    (aumentarDesdeHijo)="aumentar()"
+    (disminuirDesdeHijo)="disminuir()"
+
+/>
+
+<h5>El mensaje recibido desde el hijo es: {{mensajeRecibido}}</h5>
+<br>
+<br>
+<br>
+<h1>Contador: </h1>
+<p>{{valorContador}}</p>
