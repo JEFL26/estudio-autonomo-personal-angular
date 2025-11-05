@@ -10,7 +10,11 @@ export class PadreComponent implements OnInit{
 
   // se suelen poner los atributos definidos arriba del constructor
   nombre?:string;
+  fecha?:Date = new Date();
   pregunta?:string;
+  dolar?:number = 1000.5;
+  pi?: number = Math.PI;
+  factor:number = 0.5;
   
   constructor(
     private _servicioFamiliar : ServicioFamiliarService

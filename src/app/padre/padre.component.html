@@ -1,5 +1,9 @@
-<h1 appEstiloHermanos>{{nombre}}</h1>
+<h1>{{nombre | uppercase}}</h1>
+<h2>Hecha de hoy: {{fecha | date:'dd/MM/yyyy'}} </h2>
 <button type="button" (click)="saludar()">Saludar</button>
+<h2>Cuanto cotiza el dolar: {{dolar | currency:""}}</h2>
+<h2>El numero PI: {{pi | number:'1.2-2'}}</h2>
+<h2>El porcentaje es: {{factor | percent}}</h2>
 <button type="button" (click)="preguntar()">Preguntar por hijo</button>
 
 <p>{{pregunta}}</p>
