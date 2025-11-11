@@ -13,7 +13,7 @@ const routes: Routes = [
     path: 'products', component: ProductsComponent
   },
   {
-    path: 'products/:category/:productId', component: ProductDetailComponent
+    path: 'products/:productId', component: ProductDetailComponent
   },
   {
     path: 'contact', component: ContactComponent

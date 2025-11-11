@@ -1,1 +1,8 @@
-<h1 [ngStyle]="{'background-color': color}">Aqui veras el detalle del Producto: {{product}}</h1>
+<ng-container *ngIf="!loading">
+    <h1>Producto: {{product?.name}}</h1>
+    <h2 [ngStyle]="{'color': color}">Precio: {{product?.price | currency}}</h2>
+    <h2 *ngIf="product?.description">descripcion: {{product?.description}}</h2>
+</ng-container>
+<ng-container *ngIf="loading">
+    <i style="color: blue">Cargando Informacion...</i>
+</ng-container>

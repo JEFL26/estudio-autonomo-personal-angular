@@ -30,8 +30,8 @@ import { ProductDetailComponent } from './product-detail/product-detail.componen
   imports: [
     BrowserModule,
     AppRoutingModule,
-    FormsModule,
-    ReactiveFormsModule
+    FormsModule, // para formularios de plantilla
+    ReactiveFormsModule //para formularios reactivos
   ],
   providers: [],
   bootstrap: [AppComponent]
